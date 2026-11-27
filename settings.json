@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "~Kentang Bot~",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
+    "ip": "Kentang-Anarki.aternos.me",
     "port": 92591,
-    "version": "1.21.1"
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
